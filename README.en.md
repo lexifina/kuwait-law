@@ -11,7 +11,7 @@ The law of Kuwait as a git history: one file per provision, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Kuwait's national law, which global-law reads at `kuwait/national/acts/`.
 
-**What is in it now:** one act, Law No. 63 of 2015 on combating information technology crimes, in one version: its 21 articles as issued, with no amendments recorded. The Constitution and the rest of Kuwaiti law are not here yet. [`law-63-2015/README.md`](law-63-2015/README.md) lists every article; [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
+**What is in it now:** the Constitution of 1962 and one act, Law No. 63 of 2015 on combating information technology crimes, in one version: its 21 articles as issued, with no amendments recorded. The Constitution is in [`دستور/`](%D8%AF%D8%B3%D8%AA%D9%88%D8%B1/README.md) (the preamble and 183 articles, one file each, a secondary copy of ar.wikisource rev 288722, dated 29 January 1963, the first meeting of the National Assembly, art. 182); the rest of Kuwaiti law is not here yet. [`law-63-2015/README.md`](law-63-2015/README.md) lists every article; [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
 
 Each act is a folder with one file per article: `law-63-2015/art-001.md` is Article 1 of قانون رقم 63 لسنة 2015 في شأن مكافحة جرائم تقنية المعلومات (Law No. 63 of 2015 on combating information technology crimes).
 
@@ -63,7 +63,7 @@ That version is not credited to a law: it is credited to the publisher, the Mini
 
 ## What it does not show
 
-- **The Constitution and the rest of Kuwaiti law.** Only Law 63/2015 is here; the Ministry's PDF of the Constitution has an unreadable text layer, so it is not included.
+- **The rest of Kuwaiti law.** The Constitution is a secondary copy of ar.wikisource, not yet compared with the official text; the Ministry's own PDF of it has an unreadable text layer. Only Law 63/2015 is otherwise here.
 - **Amendments.** Law 63/2015 is recorded as issued; amendments, if any, are not.
 - **The preamble's recitals and the explanatory memorandum**, which are left out.
 
