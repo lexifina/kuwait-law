@@ -68,3 +68,5 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - none
+
+Internet Archive copies of Kuwait Al-Youm (the live site is never contacted): 65 texts carry a `Source-copy: Internet Archive` trailer; the history was rebuilt once to insert them by in-force date; tatweel (kashida) was removed and whitespace normalised, wording unchanged.
