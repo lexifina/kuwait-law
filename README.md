@@ -95,3 +95,5 @@ python3 tools/law.py show 2026-01-01 kuwait/national/acts/law-63-2015/art-001.md
 - [performance/](https://github.com/lexifina/global-law/tree/main/performance): سرعة الأدوات كما قيست
 - [visualisations/](https://github.com/lexifina/global-law/tree/main/visualisations): رسوم بيانية وروابط عبر قوانين العالم
 - [الثغرات](https://github.com/lexifina/global-law/tree/main/vulnerabilities): أخطاء في التشريعات كما نُشرت
+
+نسخ «الكويت اليوم» من أرشيف الإنترنت (لا يُتصل بالموقع الحي أبدًا): 65 نصًا تحمل تذييل `Source-copy: Internet Archive`، أُعيد بناء السجل مرة واحدة لإدراجها بحسب تواريخ نفاذها؛ أُزيلت الكشيدة (التطويل) ووُحِّدت المسافات ولم تُغيَّر الصياغة.
