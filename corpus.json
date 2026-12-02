@@ -1,0 +1,17 @@
+{
+ "corpus": "kw/national/acts",
+ "path": "kuwait/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Ministry of Justice of Kuwait (وزارة العدل)",
+ "name": "Kuwait",
+ "code": "KW",
+ "language": "ar",
+ "coverage": "1 acts, 1 dated versions from 2015-07-07 to 2015-07-07; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2015-07-07",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Ministry of Justice of Kuwait (وزارة العدل).",
+ "in_force_trailer": "In-force"
+}
