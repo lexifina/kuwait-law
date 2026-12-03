@@ -11,9 +11,9 @@ The law of Kuwait as a git history: one file per provision, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Kuwait's national law, which global-law reads at `kuwait/national/acts/`.
 
-**What is in it now:** the Constitution of 1962 and one act, Law No. 63 of 2015 on combating information technology crimes, in one version: its 21 articles as issued, with no amendments recorded. The Constitution is in [`دستور/`](%D8%AF%D8%B3%D8%AA%D9%88%D8%B1/README.md) (the preamble and 183 articles, one file each, a secondary copy of ar.wikisource rev 288722, dated 29 January 1963, the first meeting of the National Assembly, art. 182); the rest of Kuwaiti law is not here yet. [`law-63-2015/README.md`](law-63-2015/README.md) lists every article; [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
+**What is in it now:** the Constitution of 1962 and one act, Law No. 63 of 2015 on combating information technology crimes, in one version: its 21 articles as issued, with no amendments recorded. The Constitution is in [`دستور/`](%D8%AF%D8%B3%D8%AA%D9%88%D8%B1/README.md) (the preamble and 183 articles, one file each, a secondary copy of ar.wikisource rev 288722, dated 29 January 1963, the first meeting of the National Assembly, art. 182); the rest of Kuwaiti law is not here yet. [`قوانين/2015/law-63-2015/README.md`](%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86/2015/law-63-2015/README.md) lists every article; [`REPRODUCE.md`](REPRODUCE.md) says how the files were made.
 
-Each act is a folder with one file per article: `law-63-2015/art-001.md` is Article 1 of قانون رقم 63 لسنة 2015 في شأن مكافحة جرائم تقنية المعلومات (Law No. 63 of 2015 on combating information technology crimes).
+Each act is a folder with one file per article: `قوانين/2015/law-63-2015/art-001.md` is Article 1 of قانون رقم 63 لسنة 2015 في شأن مكافحة جرائم تقنية المعلومات (Law No. 63 of 2015 on combating information technology crimes).
 
 The text is in Arabic, as the Ministry of Justice publishes it. An English translation is not part of this record.
 
@@ -23,8 +23,8 @@ The text is in Arabic, as the Ministry of Justice publishes it. An English trans
 | --- | --- |
 | Every change to Article 1 of Law 63/2015 | `git log -p --word-diff -- law-63-2015/art-001.md` |
 | Which act wrote each line of Article 1? | `git blame law-63-2015/art-001.md` |
-| Every version of Law 63/2015, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- law-63-2015 ":^law-63-2015/README.md"` |
-| Article 1 as in force on 1 January 2026 | `python tools/on.py 2026-01-01 law-63-2015 art-001` |
+| Every version of Law 63/2015, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- قوانين/2015/law-63-2015 ":^قوانين/2015/law-63-2015/README.md"` |
+| Article 1 as in force on 1 January 2026 | `python tools/on.py 2026-01-01 قوانين/2015/law-63-2015 art-001` |
 
 **Outside git**, we also host this record publicly, for free:
 
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add kuwait/national/acts
-python3 tools/law.py show 2026-01-01 kuwait/national/acts/law-63-2015/art-001.md
+python3 tools/law.py show 2026-01-01 kuwait/national/acts/قوانين/2015/law-63-2015/art-001.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
